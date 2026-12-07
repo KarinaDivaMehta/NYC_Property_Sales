@@ -34,7 +34,7 @@ NYC_Property_Sales/
 
 ## Major Functionality
 
-### 1. Data Import & Consolidation — `notebooks/01_data_import_and_consolidation.ipynb`
+### 1. Data Import & Consolidation - `notebooks/01_data_import_and_consolidation.ipynb`
 
 - **Download:** Fetches the dataset from Kaggle with `kagglehub`.
 - **File collection:** Collects every sales CSV. It skips the `BuildingClassification.csv` lookup file and the duplicate `.ipynb_checkpoints` files.
@@ -45,7 +45,7 @@ NYC_Property_Sales/
 - **Consolidation:** Combines all files with `unionByName(allowMissingColumns=True)`. The result is **1,626,742 rows × 23 columns**.
 - **Output:** `data/consolidated_nyc_sales.parquet`
 
-### 2. Data Cleaning — `notebooks/02_data_cleaning.ipynb`
+### 2. Data Cleaning - `notebooks/02_data_cleaning.ipynb`
 
 - **Pre-cleaning profile:** Counts nulls and blank strings in each column, checks `Ease-Ment` and looks at how `Sale Price` is distributed.
 - **Cleaning steps:**
@@ -59,7 +59,7 @@ NYC_Property_Sales/
 
 > **Note:** Sales with a $0 or null price are **kept** in the cleaned data. They are transfers that weren't market sales, such as gifts or deed corrections. Each analysis notebook decides whether to filter them out.
 
-### 3. Exploratory Data Analysis — `notebooks/03_exploratory_data_analysis.ipynb`
+### 3. Exploratory Data Analysis - `notebooks/03_exploratory_data_analysis.ipynb`
 
 The EDA looks at five questions:
 
@@ -71,7 +71,7 @@ The EDA looks at five questions:
 
 **Takeaway:** Borough, year, size and building type are promising predictors for the modeling notebooks.
 
-### 4. Sale Price Modeling (Regression) — `notebooks/04_sale_price_modeling.ipynb`
+### 4. Sale Price Modeling (Regression) - `notebooks/04_sale_price_modeling.ipynb`
 
 - **Preprocessing:**
   - Drops duplicate rows.
@@ -88,7 +88,7 @@ The EDA looks at five questions:
 
 - **Conclusion:** The tree models improve a lot on the baseline. Predictions are still off by more than $370K on average, so sale price depends on more than the available features.
 
-### 5. Borough Classification Modeling — `notebooks/05_borough_classification_modeling.ipynb`
+### 5. Borough Classification Modeling - `notebooks/05_borough_classification_modeling.ipynb`
 
 - **Leakage removal:** Excludes the columns that identify the borough directly or almost directly: `Borough`, `Neighborhood`, `Zip Code`, `Address`, `Block`, `Lot` and the "At Present" class columns.
 - **Feature engineering:**
