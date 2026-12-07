@@ -1,0 +1,6 @@
+pyspark>=4.0
+kagglehub>=1.0
+pandas>=2.0
+numpy
+matplotlib
+jupyter
