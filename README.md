@@ -121,8 +121,8 @@ The project is organized as notebooks and doesn't define any classes. These are 
 
 | Function / Method | Notebook | Description |
 |---|---|---|
-| `year_and_borough(path)` | 01, 03 | Parses a CSV filename and returns `(year, borough)`. Fixes 2-digit years and the spelling of Staten Island. |
-| `rename_map` (dict) | 01, 03 | Maps the old column names to the standard names. |
+| `year_and_borough(path)` | 01| Parses a CSV filename and returns `(year, borough)`. Fixes 2-digit years and the spelling of Staten Island. |
+| `rename_map` (dict) | 01 | Maps the old column names to the standard names. |
 | `make_indexers(cols)` | 05 | Builds a `StringIndexer` for each categorical column (`handleInvalid="keep"`). |
 | `make_imputer(cols)` | 05 | Builds a median `Imputer` for the numeric columns. |
 | `tune_and_fit(name, pipeline, grid)` | 05 | Runs k-fold CV on a sample, then refits the best parameters on the full training set. |
